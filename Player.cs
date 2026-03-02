@@ -1,2 +1,4 @@
-gravidade = 10;
-alturaPulo = 5;
+gravidade = 20;
+alturaPulo = 35;
+
+danoDeAtaque = 100;
